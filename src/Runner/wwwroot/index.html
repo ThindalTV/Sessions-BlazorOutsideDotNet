@@ -1,0 +1,40 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo</title>
+    <base href="/" />
+    <link rel="preload" id="webassembly" />
+    <link rel="stylesheet" href="https://localhost:7014/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="https://localhost:7014/css/app.css" />
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link href="https://localhost:7014/Demo.styles.css" rel="stylesheet" />
+</head>
+
+<body style="background: #CCC;">
+    <div>
+        <h1>Test page</h1>
+        <ul>
+            <li><a href="/">Original</a></li>
+            <li><a href="index-step-1.html">Step 1</a></li>
+            <li><a href="index-step-2.html">Step 2</a></li>
+            <li><a href="index-step-3.html">Step 3</a></li>
+            <li><a href="index-done.html">Done</a></<li>
+            <li><a href="components-1.html">Components</a></li>
+        </ul>
+    </div>
+    <div id="app" style="background: #FFF; min-width: 100px; min-height: 100px;">
+        Blazor goes here
+    </div>
+
+    <div id="blazor-error-ui">
+        An unhandled error has occurred.
+        <a href="." class="reload">Reload</a>
+        <span class="dismiss">🗙</span>
+    </div>
+    <script src="https://localhost:7014/_framework/blazor.webassembly.js"></script>
+</body>
+
+</html>

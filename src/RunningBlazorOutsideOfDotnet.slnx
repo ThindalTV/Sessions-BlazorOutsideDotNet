@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Runner/">
+    <Project Path="Runner/Runner.csproj" Id="a79e0492-2027-4400-ac09-c3112a81055a" />
+  </Folder>
+  <Project Path="Demo/Demo.csproj" Id="8c170eb9-ba4e-4e1e-9051-9f1bf72a643f" />
+  <Project Path="DevHost/DevHost.csproj" Id="889351f7-06ff-4f23-ac3e-3404122e46ce" />
+</Solution>
